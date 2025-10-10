@@ -1,0 +1,20 @@
+body {
+  background-color: #121212;
+  color: #ffffff;
+}
+
+textarea {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+.card {
+  background-color: #1f1f1f;
+  border: 1px solid #333;
+}
+
+.list-group-item {
+  background-color: transparent;
+  color: white;
+  border-color: #444;
+}
